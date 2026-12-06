@@ -1,4 +1,4 @@
-## [Triwersumpedia ↗](https://unshleepd.github.io/web/)
+https://unshleepd.github.io/web/
 
 Archiwum MediaWiki prowadzone w Git.
 
