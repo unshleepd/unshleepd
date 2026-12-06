@@ -1,4 +1,4 @@
-<table width="100%">
+[<table width="100%">
   <tr>
     <td width="50%" align="left" valign="middle">
       <p><a href="https://unshleepd.github.io/web/">https://unshleepd.github.io/web/</a></p>
@@ -8,3 +8,6 @@
     </td>
   </tr>
 </table>
+](https://unshleepd.github.io/web/
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=unshleepd&layout=compact&langs_count=18&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=unshleepd&layout=compact&langs_count=18&theme=dark_github)\)
